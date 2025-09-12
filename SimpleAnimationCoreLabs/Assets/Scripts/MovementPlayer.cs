@@ -21,6 +21,7 @@ public class MovementPlayer : MonoBehaviour
     void Update()
     {
         rb.linearVelocity = moveInput * moveSpeed;
+
     }
 
     public void Move(InputAction.CallbackContext context)
